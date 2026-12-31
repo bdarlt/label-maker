@@ -1,7 +1,7 @@
 # Description
 Refined botanical tea packaging look with a warm cream paper ground, soft watercolor misty hills, muted slate-blue and sage-green tea leaf motifs, and delicate gold filigree framing.
 
-![Example of Nilgiri Style](nilgiri-style-example.png)
+![Example of Nilgiri Style](nilgiri-style-example.jpg)
 
 ##Do
 
